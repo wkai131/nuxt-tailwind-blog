@@ -1,0 +1,11 @@
+/* 在 Layout 中定義一些"全域"樣式  EX:背景色*/
+body {
+    background-color: #f3f4f6;
+}
+
+/* NuxtLink 被啟動時， 會自動加上 'router-link-active' class 
+    可以用 Tailwind 的 @apply 來為它上色
+*/
+.router-link-active {
+    @apply font-bold text-blue-600;
+}
